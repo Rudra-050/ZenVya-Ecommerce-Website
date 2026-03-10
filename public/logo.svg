@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" fill="currentColor">
+  <!-- Top line -->
+  <path d="M310 100 L710 100 L680 130 L340 130 Z"/>
+  
+  <!-- Second line -->  
+  <path d="M345 150 L655 150 L630 175 L370 175 Z"/>
+  
+  <!-- Left diagonal stroke -->
+  <path d="M345 195 L310 240 L230 330 L180 330 L260 240 L295 195 Z"/>
+  
+  <!-- Top horizontal of Z -->
+  <path d="M295 195 L630 195 L605 220 L320 220 Z"/>
+  
+  <!-- Main diagonal Z -->
+  <path d="M605 220 L480 360 L630 360 L680 360 L630 410 L440 410 L390 360 L515 220 Z"/>
+  
+  <!-- Bottom horizontal of Z -->
+  <path d="M390 360 L180 360 L205 390 L440 390 Z"/>
+  
+  <!-- Bottom lines -->
+  <path d="M205 410 L630 410 L655 435 L230 435 Z"/>
+  <path d="M230 455 L680 455 L710 485 L260 485 Z"/>
+</svg>
